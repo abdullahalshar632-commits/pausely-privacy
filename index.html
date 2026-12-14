@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سياسة خصوصية Pausely — Pausely Privacy Policy</title>
+<style>
+  :root { --fg:#1b1d22; --muted:#5d6470; --line:#e3e6eb; --bg:#ffffff; --accent:#2f6bff; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.75 system-ui, "Segoe UI", Tahoma, Arial, sans-serif;
+  }
+  main { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 34px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 18px 0 4px; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0 0 24px; }
+  .lead { background: #f6f8fc; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .93rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: start; vertical-align: top; }
+  th { background: #f6f8fc; font-weight: 600; }
+  ul, ol { padding-inline-start: 22px; }
+  li { margin: 4px 0; }
+  code { background: #f2f4f8; border-radius: 4px; padding: 1px 5px; font-size: .9em; }
+  a { color: var(--accent); }
+  .lang-switch { margin: 0 0 26px; }
+  .lang-switch a { display: inline-block; margin-inline-end: 14px; font-size: .9rem; }
+  .divider { margin: 56px 0 0; border: 0; border-top: 2px solid var(--line); }
+  .en { direction: ltr; text-align: left; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 40px; }
+</style>
+</head>
+<body>
+<main>
+
+  <nav class="lang-switch">
+    <a href="#ar">العربية</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <!-- ================= ARABIC ================= -->
+  <section id="ar">
+    <h1>سياسة خصوصية Pausely</h1>
+    <p class="meta">آخر تحديث: ١٣ ديسمبر ٢٠٢٦ · الإصدار 1.1 · اسم الحزمة: <code>com.pausely.app</code></p>
+
+    <p class="lead">
+      Pausely بيشتغل <strong>محليًا بالكامل</strong> على جهازك. مفيش حساب، مفيش سيرفر،
+      مفيش إرسال بيانات لنا أو لأي طرف تالت، ومفيش إعلانات ولا حزم تحليلات.
+      كل رقم بيظهر في التطبيق محسوب من بيانات جهازك وبيتخزن عليه.
+    </p>
+
+    <h2>١. البيانات اللي التطبيق بيقراها</h2>
+    <table>
+      <thead>
+        <tr><th>البيانات</th><th>مصدرها</th><th>ليه</th><th>فين بتتخزن</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>وقت استخدام كل تطبيق وعدد فتحاته</td>
+          <td><code>UsageStatsManager</code> (صلاحية «الوصول لبيانات الاستخدام»)</td>
+          <td>حساب وقت اليوم ومقارنته بحدودك</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+        <tr>
+          <td>عدد النقرات/الجلسات وأوقاتها</td>
+          <td>نفس المصدر</td>
+          <td>تقسيم الجلسات والتحليلات</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+        <tr>
+          <td>استهلاك الشبكة لكل تطبيق</td>
+          <td><code>NetworkStatsManager</code> (+ <code>READ_PHONE_STATE</code> لبيانات الموبايل)</td>
+          <td>عرض الواي فاي/البيانات</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+        <tr>
+          <td>نطاق الموقع المفتوح في المتصفح</td>
+          <td>خدمة الوصول (Accessibility) تقرا <strong>عنوان الصفحة فقط</strong></td>
+          <td>حساب وقت كل موقع وحجب المواقع المخلة</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+        <tr>
+          <td>أسماء عناصر واجهة التطبيق (view-id/class/وصف) في تطبيقات الفيديو القصير المدعومة</td>
+          <td>خدمة الوصول، <strong>ولو فعّلت «منع الشورتس والريلز» بس</strong></td>
+          <td>كشف مشغّل Shorts/Reels/Spotlight وقفله</td>
+          <td>في الذاكرة لحظة الفحص، مفيش تخزين</td>
+        </tr>
+        <tr>
+          <td>نصوص الإشعارات</td>
+          <td>خدمة مستمع الإشعارات، <strong>ولو فعّلت «ذكاء الإشعارات» بس</strong></td>
+          <td>تجميع الإشعارات غير المهمة في ملخص</td>
+          <td>متخزّنة مشفّرة بـAES-GCM بمفتاح جوه Android Keystore، وبتتمسح أول ما تتقرا</td>
+        </tr>
+        <tr>
+          <td>اسمك (اللي بتكتبه في البداية) وأهدافك وهواياتك وعاداتك</td>
+          <td>إدخالك أنت</td>
+          <td>التخصيص والنصائح</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+        <tr>
+          <td>سجل الخروج/الانتكاسة وملاحظاتك</td>
+          <td>إدخالك أنت</td>
+          <td>خطة التعافي</td>
+          <td>DataStore على الجهاز</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      <strong>مش بنقرا:</strong> جهات الاتصال، الرسائل، الصور، الملفات، الموقع الجغرافي (GPS)،
+      الكاميرا، الميكروفون، ولا سجل المكالمات. التطبيق مش بياخد صلاحية الإنترنت إلا لخدمات الشبكة
+      المحلية (VPN محلي لفلترة DNS ومنع الشبكة) — مفيش أي طلب بيروح لسيرفر تابع لنا.
+    </p>
+
+    <h2>٢. الصلاحيات وسببها</h2>
+    <h3>الوصول لبيانات الاستخدام</h3>
+    <p>أساس حساب الوقت والحدود. بدونها التطبيق مش بيقدر يعمل حاجة.</p>
+    <h3>العرض فوق التطبيقات</h3>
+    <p>شاشة الاحتكاك وأقفال الجلسات.</p>
+    <h3>الإشعارات</h3>
+    <p>الإشعار الدائم أثناء المراقبة والتنبيهات.</p>
+    <h3>خدمة الوصول (Accessibility)</h3>
+    <p>
+      قراءة عنوان الصفحة في المتصفحات المدعومة لتتبع المواقع وحجبها، وفحص <strong>أسماء عناصر
+      الواجهة</strong> في تطبيقات الفيديو القصير (يوتيوب/إنستجرام/فيسبوك/سناب شات/تيك توك) عشان
+      تقفل مشغّل Shorts/Reels. <strong>مش بتقرا محتوى الشاشة ولا الكتابة ولا بتتحكم في تطبيقات تانية.</strong>
+    </p>
+    <h3>مستمع الإشعارات</h3>
+    <p>اختياري، لميزة «ذكاء الإشعارات» فقط.</p>
+    <h3>التحكم في عدم الإزعاج</h3>
+    <p>لتقليل الإشعارات في وضع الديتوكس، وبيرجّع الحالة زي ما كانت.</p>
+    <h3>VPN محلي</h3>
+    <p>
+      نفق على الجهاز نفسه لفلترة DNS ومنع الشبكة لتطبيقات مختارة. مفيش سيرفر تابع لـPausely.
+      الاستعلامات المحجوبة بنرد عليها من الجهاز نفسه (<code>0.0.0.0</code>)، والاستعلامات المسموحة
+      بتتمرر لخادم DNS عام (<code>1.1.1.1</code>، Cloudflare) زي ما بيحصل في أي اتصال إنترنت عادي.
+      في وضع «منع الشبكة» الباكتات بتترمي ومابتطلعش لأي وجهة، وترافيك التطبيقات التانية مش بيدخل
+      النفق أصلًا.
+    </p>
+    <h3>مسؤول الجهاز</h3>
+    <p>يصعّب إلغاء التثبيت أثناء الحماية. مفيش وصول لبيانات الجهاز ولا مسح.</p>
+    <h3>استثناء البطارية</h3>
+    <p>يمنع الشركات المصنعة من قتل خدمة المراقبة.</p>
+
+    <h2>٣. المشاركة والإفصاح</h2>
+    <p>
+      <strong>مفيش مشاركة.</strong> التطبيق مش بيبيع ولا بيأجّر ولا بيشارك أي بيانات مع أي طرف.
+      مفيش SDK إعلانات، ولا تحليلات، ولا تتبّع، ولا Crash reporting خارجي.
+    </p>
+
+    <h2>٤. مدة الاحتفاظ والحذف</h2>
+    <ul>
+      <li>وقت التطبيقات: آخر <strong>٣٠ يوم</strong> (والتحليل لحد <strong>٩٠ يوم</strong>).</li>
+      <li>المواقع: آخر <strong>٦٠ يوم</strong>.</li>
+      <li>الإعدادات والأهداف: لحد ما تمسحها أو تحذف التطبيق.</li>
+      <li>
+        <strong>الحذف:</strong> «مسح بيانات التطبيق» من إعدادات أندرويد أو إلغاء التثبيت بيمسح كل
+        حاجة نهائيًا. مفيش نسخة عندنا نحذفها.
+      </li>
+      <li>
+        التطبيق بيوقف النسخ الاحتياطي (<code>android:allowBackup="false"</code>)، فمفيش نسخة من
+        بياناته على حساب Google ولا بتنتقل لجهاز تاني.
+      </li>
+    </ul>
+
+    <h2>٥. الأمان</h2>
+    <ul>
+      <li>البيانات في <code>DataStore</code> داخل مساحة التطبيق الخاصة، ومش متاحة لتطبيقات تانية.</li>
+      <li>
+        الإجراءات الحساسة (إيقاف الحجب، حذف موقع، فك حظر تطبيق، الصلاحيات، التجاوز الطارئ) محمية
+        برقم سري محلي أو بصمة.
+      </li>
+      <li>«الوضع الخاص» بيمنع لقطات الشاشة وإظهار المحتوى في قائمة التطبيقات الأخيرة.</li>
+      <li>
+        الرقم السري بيتخزن كـhash محلي (PBKDF2‑SHA256 بملح عشوائي)، ومش بيتبعت لأي مكان.
+        المحاولات الغلط بتعدّ، والانتظار بيكبر بعد ٥ محاولات.
+      </li>
+    </ul>
+
+    <h2>٦. الأطفال</h2>
+    <p>
+      التطبيق مش موجّه للأطفال تحت ١٣ سنة، ومفيهوش حسابات ولا محتوى تفاعلي بين مستخدمين.
+      الأب أو ولي الأمر اللي بيستخدم التطبيق على جهازه هو المسؤول عن الجهاز.
+    </p>
+
+    <h2>٧. تغييرات السياسة</h2>
+    <p>
+      أي تغيير جوهري هيظهر في تحديث التطبيق مع تحديث تاريخ «آخر تحديث» فوق. لو التطبيق في يوم
+      من الأيام احتاج سيرفر أو حساب، السياسة دي هتتغيّر قبل كده وهتطلب موافقتك صريحة.
+    </p>
+
+    <h2>٨. التواصل</h2>
+    <p>لأي سؤال عن الخصوصية: <a href="mailto:codexia08@gmail.com">codexia08@gmail.com</a></p>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ================= ENGLISH ================= -->
+  <section id="en" class="en">
+    <h1>Pausely Privacy Policy</h1>
+    <p class="meta">Last updated: 13 December 2026 · Version 1.1 · Package: <code>com.pausely.app</code></p>
+
+    <p class="lead">
+      Pausely runs <strong>entirely on your device</strong>. There is no account, no server, no
+      analytics, no advertising SDK and no third-party sharing. Every number in the app is computed
+      from your own device data and stored on it.
+    </p>
+
+    <h2>1. Data the app reads</h2>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Source</th><th>Why</th><th>Where it is stored</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Per-app usage time and launch counts</td>
+          <td><code>UsageStatsManager</code> (Usage Access permission)</td>
+          <td>Daily screen-time totals and your limits</td>
+          <td>DataStore on the device</td>
+        </tr>
+        <tr>
+          <td>Session and tap counts with timestamps</td>
+          <td>Same source</td>
+          <td>Session breakdowns and insights</td>
+          <td>DataStore on the device</td>
+        </tr>
+        <tr>
+          <td>Per-app network usage</td>
+          <td><code>NetworkStatsManager</code> (plus <code>READ_PHONE_STATE</code> for mobile data)</td>
+          <td>Wi-Fi and mobile data totals</td>
+          <td>DataStore on the device</td>
+        </tr>
+        <tr>
+          <td>Domain of the page open in the browser</td>
+          <td>Accessibility service reads the <strong>page title only</strong></td>
+          <td>Per-site time and blocking of adult sites</td>
+          <td>DataStore on the device</td>
+        </tr>
+        <tr>
+          <td>UI element names (view-id, class, description) in supported short-video apps</td>
+          <td>Accessibility service, <strong>only if you enable Shorts/Reels blocking</strong></td>
+          <td>Detect and close the Shorts/Reels/Spotlight player</td>
+          <td>In memory during the check; not stored</td>
+        </tr>
+        <tr>
+          <td>Notification text</td>
+          <td>Notification listener, <strong>only if you enable the notification digest</strong></td>
+          <td>Group low-priority notifications into one summary</td>
+          <td>Encrypted with AES-GCM, key held in the Android Keystore; erased after the first read</td>
+        </tr>
+        <tr>
+          <td>Your name and the goals, hobbies and habits you type</td>
+          <td>Your input</td>
+          <td>Personalisation and tips</td>
+          <td>DataStore on the device</td>
+        </tr>
+        <tr>
+          <td>Relapse log and your notes</td>
+          <td>Your input</td>
+          <td>Recovery plan</td>
+          <td>DataStore on the device</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      <strong>The app does not read:</strong> contacts, messages, photos, files, GPS location, camera,
+      microphone or call logs. The Internet permission is used only for on-device network features
+      (a local VPN for DNS filtering and network blocking). No request goes to a server of ours.
+    </p>
+
+    <h2>2. Permissions and why</h2>
+    <ul>
+      <li><strong>Usage Access</strong> — the basis of screen-time totals and limits. Without it the app cannot work.</li>
+      <li><strong>Display over other apps</strong> — the friction screen and session locks.</li>
+      <li><strong>Notifications</strong> — the ongoing monitoring notice and alerts.</li>
+      <li>
+        <strong>Accessibility</strong> — reads the page title in supported browsers to track and block
+        sites, and reads <strong>UI element names</strong> in short-video apps (YouTube, Instagram,
+        Facebook, Snapchat, TikTok) to close the Shorts/Reels player. It does not read screen content
+        or keystrokes and does not control other apps.
+      </li>
+      <li><strong>Notification listener</strong> — optional, notification digest only.</li>
+      <li><strong>Do Not Disturb access</strong> — fewer notifications in detox mode; the previous state is restored.</li>
+      <li>
+        <strong>Local VPN</strong> — an on-device tunnel for DNS filtering and per-app network blocking.
+        There is no Pausely server. Blocked queries are answered on the device with
+        <code>0.0.0.0</code>; allowed queries are forwarded to a public resolver
+        (<code>1.1.1.1</code>, Cloudflare) exactly as they would be without filtering. In per-app
+        blocking mode packets are dropped and sent nowhere, and other apps' traffic never enters the tunnel.
+      </li>
+      <li><strong>Device admin</strong> — makes uninstall harder while protection is on. No device data access, no wiping.</li>
+      <li><strong>Battery optimisation exemption</strong> — stops device makers from killing the monitoring service.</li>
+    </ul>
+
+    <h2>3. Sharing and disclosure</h2>
+    <p>
+      <strong>None.</strong> The app does not sell, rent or share any data with anyone. There is no
+      advertising SDK, no analytics, no tracking and no external crash reporting.
+    </p>
+
+    <h2>4. Retention and deletion</h2>
+    <ul>
+      <li>App usage: last <strong>30 days</strong> (analysis up to <strong>90 days</strong>).</li>
+      <li>Sites: last <strong>60 days</strong>.</li>
+      <li>Settings and goals: until you clear them or uninstall.</li>
+      <li>
+        <strong>Deletion:</strong> "Clear app data" in Android settings or uninstalling removes
+        everything permanently. There is no copy on our side to delete.
+      </li>
+      <li>
+        The app disables backup (<code>android:allowBackup="false"</code>), so no copy of its data
+        exists in a Google account and none moves to another device.
+      </li>
+    </ul>
+
+    <h2>5. Security</h2>
+    <ul>
+      <li>Data lives in <code>DataStore</code> inside the app's private storage and is not available to other apps.</li>
+      <li>
+        Sensitive actions (turning blocking off, deleting a site, unblocking an app, permissions,
+        emergency override) are protected by a local PIN or biometrics.
+      </li>
+      <li>Private mode blocks screenshots and hides content in the recent-apps list.</li>
+      <li>
+        The PIN is stored as a local hash (PBKDF2‑SHA256 with a random salt) and is never sent
+        anywhere. Wrong attempts are counted, and the wait grows after 5 attempts.
+      </li>
+    </ul>
+
+    <h2>6. Children</h2>
+    <p>
+      The app is not directed to children under 13. It has no accounts and no user-to-user content.
+      The parent or guardian who runs the app on their own device is responsible for that device.
+    </p>
+
+    <h2>7. Policy changes</h2>
+    <p>
+      Any material change appears in an app update together with a new "last updated" date. If the
+      app ever needs a server or an account, this policy will change first and will ask for your
+      explicit consent.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>Privacy questions: <a href="mailto:codexia08@gmail.com">codexia08@gmail.com</a></p>
+  </section>
+
+  <footer>Pausely · com.pausely.app</footer>
+</main>
+</body>
+</html>
